@@ -1,6 +1,10 @@
 {
   "name": "steamos_friends_activity",
   "version": "1.3.3",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AG69075/SteamOS_plugin_Friends_activity.git"
+  },
   "description": "Floating \"Friends who played\" bubble over the app-details hero art, Clean GameView compatible",
   "type": "module",
   "scripts": {
